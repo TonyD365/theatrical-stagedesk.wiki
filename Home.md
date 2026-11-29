@@ -11,6 +11,7 @@ every control and display on the desk.
 | [Getting started](Getting-started) | Install, place the desk, pick a network, patch |
 | [The desk surface](The-desk-surface) | Faders, playback, every keypad key, level wheel, network dropdown |
 | [The displays](The-displays) | Every display on the two monitors |
+| [The SD-X (large desk)](The-SD-X) | The larger console: fader wing, target keys, encoders, keypad touchscreen |
 | [Command line](Command-line) | Syntax reference with examples |
 | [Example show](Example-show) | A worked show from empty desk to GO |
 | [FAQ and troubleshooting](FAQ) | Common problems |

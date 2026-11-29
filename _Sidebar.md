@@ -7,6 +7,8 @@
 - [控台面板](The-desk-surface-zh-CN)
 - [The displays](The-displays)
 - [显示页](The-displays-zh-CN)
+- [The SD-X (large desk)](The-SD-X)
+- [SD-X 大型控台](The-SD-X-zh-CN)
 - [Command line](Command-line)
 - [命令行](Command-line-zh-CN)
 - [Example show](Example-show)
