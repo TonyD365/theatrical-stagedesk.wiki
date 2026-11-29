@@ -16,7 +16,7 @@ every control and display on the desk.
 | [Example show](Example-show) | A worked show from empty desk to GO |
 | [FAQ and troubleshooting](FAQ) | Common problems |
 
-Quick facts: 120 channels on one universe, 80 submasters (40 physical faders on two pages),
+Quick facts: 512 channels on one universe, 80 submasters (40 physical faders on two pages),
 multiple cue lists with tracking, five palette kinds (intensity, focus, colour, beam, presets),
 effects, macros, snapshots and show files saved in the world.
 
