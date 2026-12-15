@@ -12,6 +12,7 @@ every control and display on the desk.
 | [The desk surface](The-desk-surface) | Faders, playback, every keypad key, level wheel, network dropdown |
 | [The displays](The-displays) | Every display on the two monitors |
 | [The SD-X (large desk)](The-SD-X) | The larger console: fader wing, target keys, encoders, keypad touchscreen |
+| [Web mirror](https://github.com/TonyD365/stage-desk/blob/main/docs/guide/web.md) | Both monitors and the keys in a web browser, in separate windows if you like |
 | [Command line](Command-line) | Syntax reference with examples |
 | [Example show](Example-show) | A worked show from empty desk to GO |
 | [FAQ and troubleshooting](FAQ) | Common problems |
