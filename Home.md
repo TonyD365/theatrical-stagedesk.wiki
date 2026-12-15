@@ -17,7 +17,8 @@ not affiliated with ETC.) It drives [Theatrical](https://modrinth.com/mod/theatr
 | Know what each display shows and how to use it | [The displays](The-displays) |
 | Look up a command | [Command line](Command-line) |
 | Run the large console | [The SD-X](The-SD-X) |
-| Use the desk in a web browser | [Web mirror](https://github.com/TonyD365/theatrical-stagedesk/blob/main/docs/guide/web.md) |
+| Use the desk in a web browser | [Fixture profiles](https://github.com/TonyD365/theatrical-stagedesk/blob/main/docs/guide/fixture-profiles.md) | Add your own lights to the library with JSON files; how a mod ships them |
+| [Web mirror](https://github.com/TonyD365/theatrical-stagedesk/blob/main/docs/guide/web.md) |
 | Fix a problem | [FAQ and troubleshooting](FAQ) |
 
 ## Pages
