@@ -18,8 +18,8 @@
 
 **Elsewhere**
 
-- [Website](https://tonyd365.github.io/stage-desk/)
-- [Download](https://github.com/TonyD365/stage-desk/releases/latest)
-- [FAQ](https://github.com/TonyD365/stage-desk/wiki/faq)
-- [Report a problem](https://github.com/TonyD365/stage-desk/issues/new/choose)
-- [中文说明](https://github.com/TonyD365/stage-desk/blob/main/README.zh-CN.md)
+- [Website](https://tonyd365.github.io/theatrical-stagedesk/)
+- [Download](https://github.com/TonyD365/theatrical-stagedesk/releases/latest)
+- [FAQ](https://github.com/TonyD365/theatrical-stagedesk/wiki/faq)
+- [Report a problem](https://github.com/TonyD365/theatrical-stagedesk/issues/new/choose)
+- [中文说明](https://github.com/TonyD365/theatrical-stagedesk/blob/main/README.zh-CN.md)

@@ -1,6 +1,6 @@
 # The displays
 
-![A monitor](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/sd1-monitor.png)
+![A monitor](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/sd1-monitor.png)
 
 The desk has two touch monitors on stands behind the deck. Monitor 1 is on the left and monitor 2 on
 the right. Tap with **right-click**, and scroll lists with the **mouse wheel** (see
@@ -8,6 +8,20 @@ the right. Tap with **right-click**, and scroll lists with the **mouse wheel** (
 same command line; monitor 2 also has the softkey row under it.
 
 At first, monitor 1 shows the Live Table (tab 1) and monitor 2 shows the PSD (tab 2).
+
+**Find a display fast**
+
+| I want to... | Go to |
+| --- | --- |
+| Look at levels, select channels | [Channels](#channels--live-table-tab-1) |
+| See and run cues | [PSD](#psd-tab-2), [Cues](#cues-tab-16) |
+| Set colour, focus, beam | [ML Controls](#ml-controls-tab-5), [Color Picker](#color-picker-tab-27), [Gel Picker](#gel-picker) |
+| Store and recall looks | [Palettes and Presets](#palettes-and-presets-tabs-22-26), [Groups](#groups-tab-17), [Direct Selects](#direct-selects-tab-4) |
+| Draw a stage plan | [Magic Sheets](#magic-sheets-tab-3-and-magic-sheet-list-tab-14) |
+| Patch fixtures | [Patch](#patch-tab-12) |
+| Save or open a show | [Browser](#browser-the-cia) |
+| Move lights follow a player | [Focus Points and Trackables](#focus-points-tab-43-and-trackables-tab-44) |
+| Rearrange the screens | [Tab bar](#tab-bar-and-displays-browser), [Home](#home), [Quick Access](#quick-access) |
 
 Monitor 2 is shorter than monitor 1 (its softkeys and encoders take the space), so its displays show fewer rows and the text keeps the same size. A list that does not all fit scrolls with the wheel and draws a scroll bar at its right edge (the Cue List follows the current cue; the Layout Sheet, Pixel Preview, Custom Direct Select, Output Viewer and About scroll by rows).
 
@@ -48,6 +62,22 @@ for a keyboard: a title starting `Label`, a box with the text and a cursor, and 
 `Enter` work too. `Enter` keeps the label, `Esc` (or the deck's `Clear`/`Escape`) cancels, and
 a label holds up to 24 characters. `Caps` and `Shift` change the case; `Shift` is used up by one letter.
 `Tab` and `Sym` do nothing. When it ends, the display comes back.
+
+## Quick Access
+
+![Quick Access: Magic Sheet over the Channels display](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-quick-access.jpg)
+
+Quick Access puts three pop-ups one tap away on either monitor. The icons sit at the top left of the monitor, next to its number.
+
+| Tap | Opens (over the front tab) |
+| --- | --- |
+| Wand icon | Magic Sheet |
+| Beams icon | ML Controls |
+| Camera icon | Snapshots |
+| The same icon again | Closes the pop-up |
+| The `BLIND` label in the top bar | Back to Live |
+
+Setup > Displays has *Pop-up Magic Sheet* and *Pop-up Nav Lock* for how the pop-up Magic Sheet behaves. See [Magic Sheets](#magic-sheets-tab-3-and-magic-sheet-list-tab-14) and [ML Controls](#ml-controls-tab-5).
 
 ## Tab bar and Displays browser
 
@@ -108,7 +138,10 @@ section below says.
 
 ## Channels / Live Table (Tab 1)
 
-![Channels, tab 1](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab1.jpg)
+![Channels, tab 1](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab1.jpg)
+![Live Summary with a group selected](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-cl-select.jpg)
+![Live Table (Format)](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tv-table.jpg)
+![Live Summary after `Chan 21 Thru 26 ... At 50`](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-cl-live.jpg)
 
 **Open:** it is monitor 1's first display; `Live` opens it; `Blind` opens it in Blind; `Tab 1 Enter`.
 
@@ -164,7 +197,9 @@ edits that cue (`Blind: Cue 1/2 1 ch @ 50`). `Live` returns to the stage.
 
 ## PSD (Tab 2)
 
-![PSD, tab 2](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab2.jpg)
+![PSD, tab 2](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab2.jpg)
+![Split PSD, status panel above a shorter list](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-psd-split.jpg)
+![Fader Display format](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-psd-faders.jpg)
 
 **Open:** it is monitor 2's first display; `Tab 2 Enter`.
 
@@ -192,13 +227,7 @@ submasters of the page the fader selection wheel is on (page 1 unless it is on *
 
 **Formats.** `Format` with the PSD in focus steps through three formats: *Expanded Cue List* (the list above), *Split PSD* (a status panel above a shorter list) and *Fader Display* (the status panel above the faders of the page, with `<` `>` arrows to change page). Tapping the status panel, or Setup > Displays: PSD Time Countdown, turns the Dur cell of a running cue into a countdown (`-x.x`).
 
-**Quick Access.** The three icons at the top of each monitor (wand, beams, camera) open Magic Sheet, ML Controls and Snapshots as pop-ups over the front tab; tapping again closes them. The Blind label at the top goes Live when tapped.
-
-**Eos audit 2 additions (batch 5).** Command History lists only commands that changed something; `Undo` greys them and a `{Redo}` row brings them back. Tapping the Intensity header of the Live Summary collapses it to intensity only. The sACN Output Viewer has a side panel (universe arrows and box, Follow Command Line, About, address, source) and the Patch Output cell shows every address value. About Channel has sections (Current Value, Background, Moves, Usage, Patch, Fixture Notes, Lamp Controls), Link and size buttons; the encoders have Home / Min / Max / Mode buttons. ML Controls blocks fold and the wheel scrolls categories. The Color Picker has xy, u'v', HS, HSB, RGB and CMY views, gel match modes (Brightest, Spectral, Hybrid) and Sort No. Snapshots can record one monitor or both. Display Setup adds Preserve Blind, Blind Next/Last target, Pop-up Nav Lock and Pop-up Magic Sheet; Cue List Index adds Partition, List Solo, List Properties and List Edit.
-
-**Eos checks (batch 6).** In the Color Picker a press just outside the chart clamps to its edge, and with a gamut triangle chosen a press outside it lands on the nearest edge point. `Effect n BPM x` works on step-based and absolute effects only; editing the cycle time removes the BPM. Holding the use or attack button on a pad, slider, encoder or fader on the monitors keeps sending, so the value follows the crosshair.
-
-**Eos checks (manual v3.3.10, round 3).** Palette and preset recall act only on the selected channels (manual p.563, p.574); `Recall From Palette n` with nothing selected takes the palette's own channels. A shielded (Exclusive) sub holds its channels against cues, other subs and manual control, only Park beats it (p.677); intensity of subs is HTP unless the sub is set to LTP. Setup > User > Manual Control now has **Highlight Preset** and **Lowlight Preset**: a preset whose intensities replace the Highlight level and the Lowlight level of the list (p.488, p.532); `{chans} Highlight Rem Dim [/] n Enter` sets a temporary rem dim for that Highlight (p.533). Query has `Can't Be` (p.545). Offset follows the manual: `Reorder` puts the channels back in numeric order, `Interleave` makes spread sets (`1 Thru 12 Chan Per Group 4 Interleave` = 1,4,7,10 / 2,5,8,11 / 3,6,9,12), `Jump n` skips n channels after each group (p.509-510). `Effect n Learn Time Enter` samples the BPM from your `Enter` taps (the average of the last three taps; `Learn` ends it), `Effect n Learn Time Time Enter` sets each step's step time from the gaps between taps (p.662). The Home headings use the manual's names: Display and Control Icons, Layout Options, Single Monitor Snapshots, Workspaces (p.323-326).
+Quick Access: see [Quick Access](#quick-access).
 
 **Tap:** a cue row puts `Cue n` on the command line (it adds `Cue` first unless it is already last).
 
@@ -206,7 +235,9 @@ submasters of the page the fader selection wheel is on (page 1 unless it is on *
 
 ## Magic Sheets (Tab 3) and Magic Sheet List (Tab 14)
 
-![Layout Sheet, tab 3](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab3.jpg)
+![Layout Sheet, tab 3](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab3.jpg)
+![A Magic Sheet with its objects](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-magic-sheet.jpg)
+![Magic Sheet on monitor 2](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-m2-sheet.jpg)
 
 **Sheets (K1).** The desk keeps up to 99 Magic Sheets. `Magic Sheet n Enter` opens sheet n on the focused monitor (a new sheet starts empty; sheet 1 holds every channel), `Magic Sheet n Label` + `Enter` names it (the title shows the name), `Delete Magic Sheet n Enter Enter` removes it (the last one is only emptied). The Magic Sheet List (tab 14) lists the sheets with their labels and the number of objects; tap a row to open that sheet. The stage plan is kept per sheet: channels, objects and their looks.
 
@@ -214,13 +245,14 @@ submasters of the page the fader selection wheel is on (page 1 unless it is on *
 
 **Objects (K2).** In edit mode type the target on the command line and tap a cell: `Group 5`, `CP 3`, `IP`/`FP`/`BP n`, `Preset 2`, `Macro 1`, `Cue 4`, `Sub 2`, `Effect 1`, `Snapshot 2`, `Magic Sheet 3`, `Fader 4` (the bump button of that fader), `Pixel Map 1` (opens the Pixel Preview), `Button <key>` (any console key, for example `Button Home`), `Softkey 1`-`6` (the n-th softkey of the page in force) and `Command` (tap the cell, type the words of the keys on the keyboard and Enter; `@` is At). `Label` and a cell makes a text. A tap on an object in Live does what its key does (a group selects, a palette applies, a snapshot recalls, a Magic Sheet button opens that sheet, a command types its words). Tap an object in edit mode to pick it up, then an empty cell to move it; `Delete` and a cell removes it. A picked-up object takes `Obj Size w / h` (1 to 6 cells across and down; the cells it covers are all taps on it, and it refuses a size that does not fit), `Obj Shape` (0 rectangle, 1 tab, 2 inset), `Obj Font` (1 small, 2 normal, 3 large text) and `Obj Color` (0 the kind's own colour, 1-8 red, orange, yellow, green, cyan, blue, magenta, white).
 
-**Editor (K3).** `Quick Layout Enter` puts every group, palette, preset, macro, snapshot and sub that has content into the free cells, in order; `Quick Target Group 1 Thru 5` and a tap on a cell lays those targets out in a row from that cell. Objects always sit on the cell grid (snap is always on); the wheel pans the sheet. Not in this version: zoom.
+**Editor (K3).** `Quick Layout Enter` puts every group, palette, preset, macro, snapshot and sub that has content into the free cells, in order; `Quick Target Group 1 Thru 5` and a tap on a cell lays those targets out in a row from that cell. Objects always sit on the cell grid (snap is always on); the wheel pans the sheet. The tab tools menu has Zoom, which scales the cells (columns beyond the view are panned with the arrows).
 
 **Open from:** the Magic Sheet List (tab 14); `Tab 3 Enter`.
 
 ## Direct Selects (Tab 4)
 
-![Direct Selects, tab 4](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab4.jpg)
+![Direct Selects, tab 4](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab4.jpg)
+![Direct Selects: gold buttons are active for the selection](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-ds-gold.jpg)
 
 **Layout:** three banks side by side. Each has a type button at its top (for example `Groups`), a grid of three columns of buttons, and a pager (`<` page `>`). By default the banks show Groups, Color Palettes and Presets. Unused
 slots are blank. A button that is on the command line or running shows lit.
@@ -236,7 +268,9 @@ Buttons are listed in numeric order; the pager arrows turn the pages of a bank. 
 
 ## ML Controls (Tab 5)
 
-![ML Controls, tab 5](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab5.jpg)
+![ML Controls, tab 5](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab5.jpg)
+![ML Controls for a selected spot](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-ml-spot.jpg)
+![ML Controls: Form folded open](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-ml-spot-form.jpg)
 
 **Open:** from the browser or `Tab 5 Enter`. It appears as a "pop-up" tab (magenta, no number prefix).
 Laid out like Eos's ML Controls tab.
@@ -283,7 +317,7 @@ it itself: Strobe flashes the intensity (1-10 a second), Iris narrows the zoom. 
 
 ## Effect Status (Tab 6)
 
-![Effect Status, tab 6](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab6.jpg)
+![Effect Status, tab 6](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab6.jpg)
 
 **Title:** `Effect Status (tap to stop)`. **Columns:** Effect, Type, Source, Chans, Rate, Size, Shape, Running
 (seconds). One row per running effect.
@@ -292,7 +326,7 @@ it itself: Strobe flashes the intensity (1-10 a second), Iris narrows the zoom. 
 
 ## Virtual Keyboard (Tab 7)
 
-![Virtual Keyboard, tab 7](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab7.jpg)
+![Virtual Keyboard, tab 7](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab7.jpg)
 
 **Layout:** a copy of the Eos virtual keyboard, scaled to fit the display (it fits both monitors). From the left: the master fader pair (A and B, with their percentages, a `CL 1` box) with the load, stop and go buttons under it; `Release`, `Load`, `Assert`, `Spread`, `Off`, `Filter`, `Freeze` and `Timing Disable`; then the key blocks of the Eos face panel (`Snapshot`, `Fader`, `Macro`, `Delete`, `Path`, `Effect`, `Part`, `Cue`, `Record`, the palettes, `Preset`, `Sub`, `Group`, `Shift`, `Delay`, `Time`; the softkeys `Hold`, `Execute`, `Manual`, `Properties`, `Query`; the digit pad with `Thru`, `+`, `-`, `Clear`; `Label Note`, `Offset`, `Mark`, `Sneak`, `Rem Dim`, `+%`, `-%`, `Home`, `Out`, `Trace`, `Full`, `Level`, `QOnly Track`, `At` and a wide `Enter`; `More SK`, `Park`, `Capture`, `Select Last/Manual/Active`, `Last`, `Next`; `Live`, `Blind`, `Stage`, `Displays`, `System`, `Undo`, `Scroll Lock`, `Escape`, the page keys, `Tab`, `Flexi`, `Time`, `Format`, `Expand`, `Data`). Each key shows its name with the small keyboard shortcut in its lower right corner. Blank keys stay blank, as on the real keyboard. A pop-up tab (magenta). `Keyboard Shortcuts` bottom right is a label only.
 
@@ -300,7 +334,7 @@ it itself: Strobe flashes the intensity (1-10 a second), Iris narrows the zoom. 
 
 ## Effect Channels (Tab 8)
 
-![Effect Channels, tab 8](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab8.jpg)
+![Effect Channels, tab 8](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab8.jpg)
 
 **Title:** `Effect Channels (tap to stop the effect on that channel)`. One row per channel an effect runs on, with columns `Chan`, `Effect`, `Type`, `Param` and `Now` (the channel's live level).
 
@@ -308,8 +342,8 @@ it itself: Strobe flashes the intensity (1-10 a second), Iris narrows the zoom. 
 
 ## Pixel Maps (Tab 9) and Pixel Map Preview (Tab 10)
 
-![Pixel Maps, tab 9](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab9.jpg)
-![Pixel Map Preview, tab 10](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab10.jpg)
+![Pixel Maps, tab 9](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab9.jpg)
+![Pixel Map Preview, tab 10](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab10.jpg)
 
 **Pixel Maps** is a list with columns `#`, `Map`, `Channels`, `Size`, and one row: `1  Desk map  1-512  15 x 35`.
 Tapping the row opens the preview on the same monitor.
@@ -322,7 +356,7 @@ channel (`grid`; hold and move for a range).
 
 ## Show Control (Tab 11)
 
-![Show Control, tab 11](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab11.jpg)
+![Show Control, tab 11](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab11.jpg)
 
 **Title:** `Show Control: real time clock (tap to change the trigger time)`. **Columns:** Cue, Trigger,
 Label; one row per cue of the current list.
@@ -334,7 +368,9 @@ time also shows in the PSD's Timecode column.
 
 ## Patch (Tab 12)
 
-![Patch, tab 12](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab12.jpg)
+![Patch, tab 12](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab12.jpg)
+![Patch by Channel](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-patch-chan.jpg)
+![Patch by Address (Format)](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-patch-addr.jpg)
 
 **Open:** `Address Patch` key (toggles), softkey `Patch`, `Tab 12 Enter`, or the browser. While the Patch
 display is showing on either monitor the desk is in **patch mode**: the top bar and command line are blue,
@@ -354,11 +390,11 @@ changes, with the hint `Patch: Chan n @ address Enter`. `Live` leaves patch mode
 | The Type column (`drow`, about x 10-22) | Cycles the channel's fixture type: Dimmer, LED Fresnel, LED Panel, Moving Light, Moving Wash, Spot 8ch, RGB 3ch, Dimmer + RGB 4ch, RGB + Dimmer 4ch, Moving Head 5ch. The message is `Chan n: <type>`. |
 | Any other part of a row | Selects that channel and adds it to the command line. |
 
-See [Getting started](Getting-started#patch).
+See [Getting started](Getting-started#5-patch).
 
 ## Effects (Tab 13)
 
-![Effects, tab 13](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab13.jpg)
+![Effects, tab 13](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab13.jpg)
 
 **Title:** `Effects (tap a field to change it)`. **Columns:** `#`, `Type`, `Pattern`, `Param`, `Size`, `Cycle`, `Steps`.
 Six effects come preset:
@@ -410,7 +446,7 @@ See Magic Sheets (Tab 3): the list has `#`, `Label`, `Objects` and `Open`; tap a
 
 ## Submasters (Tab 15)
 
-![Submasters, tab 15](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab15.jpg)
+![Submasters, tab 15](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab15.jpg)
 
 **Columns:** `Sub`, `Label`, `Level`, `Mode`, `Chans` (channels it holds), `Button`, `Up`, `Dwell`, `Down` (bump
 times), `Pri` (priority), `HTP` (HTP or LTP), `Ex` (Exclusive); 999 rows. Tap `Pri` to change the priority, `HTP` to
@@ -431,7 +467,7 @@ Aim at the list to see `List (scroll to move)`.
 
 ## Cues (Tab 16)
 
-![Cues, tab 16](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab16.jpg)
+![Cues, tab 16](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab16.jpg)
 
 **Title:** `Cue List Index: List n (k lists)`. **Columns:** `Cue` (as `list/number`), `Up`, `Down`, `Delay`, `Fw/Hg`
 (`F` or `H` with time), `M`, `Moves` (channels with values), `Label`; one row per cue.
@@ -441,7 +477,9 @@ Aim at the list to see `List (scroll to move)`.
 
 ## Groups (Tab 17)
 
-![Groups, tab 17](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab17.jpg)
+![Groups, tab 17](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab17.jpg)
+![A new group in the Group List](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-gl-new.jpg)
+![The group filled](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-gl-filled.jpg)
 
 **Columns:** `Group` (number and its label), `Chans` (how many) and `Channels` (the list in order).
 
@@ -453,7 +491,7 @@ Aim at the list to see `List (scroll to move)`.
 
 ## Macros (Tab 18)
 
-![Macros, tab 18](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab18.jpg)
+![Macros, tab 18](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab18.jpg)
 
 **Title:** `Macros (Learn Macro n Enter ... Learn; tap to run)`. **Columns:** `#` (with `(learning)` while one is
 being recorded) and `Keys`, the recorded keys by name.
@@ -462,7 +500,7 @@ being recorded) and `Keys`, the recorded keys by name.
 
 ## Snapshots (Tab 19)
 
-![Snapshots, tab 19](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab19.jpg)
+![Snapshots, tab 19](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab19.jpg)
 
 **Columns:** `#`, `Monitor 1`, `Monitor 2` (the tab names each snapshot holds). The first row,
 `+  New snapshot (records the current layout)`, is a button.
@@ -478,7 +516,8 @@ The list has a column for each element (Yes when it is in the snapshot). `Snapsh
 
 ## Park (Tab 20)
 
-![Park, tab 20](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab20.jpg)
+![Park, tab 20](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab20.jpg)
+![Parked channels and addresses](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-park-eos.jpg)
 
 **Title:** `Park (tap to unpark)`. **Columns:** `Chan`, `Parked at`; one row per parked channel. Parked
 channels also show a red `P` in the Live Table.
@@ -488,7 +527,7 @@ channels also show a red `P` in the Live Table.
 
 ## Curves (Tab 21)
 
-![Curves, tab 21](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab21.jpg)
+![Curves, tab 21](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab21.jpg)
 
 **Title:** `Curves (tap to apply to the selected channels)`. **Columns:** `#`, `Curve`, `Shape`, `Chans` (how many
 channels use it). The seven curves are Linear, Square, Inverse Square, Preheat 10%, Slow Top, Switch at
@@ -515,11 +554,11 @@ Wherever a curve number is typed, a curve of the show or a built-in one (901 to 
 
 ## Palettes and Presets (Tabs 22-26)
 
-![Intensity Palettes, tab 22](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab22.jpg)
-![Focus Palettes, tab 23](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab23.jpg)
-![Color Palettes, tab 24](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab24.jpg)
-![Beam Palettes, tab 25](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab25.jpg)
-![Presets, tab 26](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab26.jpg)
+![Intensity Palettes, tab 22](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab22.jpg)
+![Focus Palettes, tab 23](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab23.jpg)
+![Color Palettes, tab 24](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab24.jpg)
+![Beam Palettes, tab 25](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab25.jpg)
+![Presets, tab 26](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab26.jpg)
 
 | Tab | Display | Command word |
 | --- | --- | --- |
@@ -552,7 +591,8 @@ you can add `@` or `Record`.
 
 ## Color Picker (Tab 27)
 
-![Color Picker, tab 27](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab27.jpg)
+![Color Picker, tab 27](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab27.jpg)
+![Color Picker views (xy, u'v', HS, HSB, RGB, CMY)](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-color-spaces.jpg)
 
 **Layout, left to right:**
 
@@ -584,7 +624,7 @@ you can add `@` or `Record`.
 
 ## Faders (Tab 28)
 
-![Faders, tab 28](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab28.jpg)
+![Faders, tab 28](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab28.jpg)
 
 **Layout:** a pop-up tab with the two banks of twenty strips, like the deck: back row on top. A header at
 the right says `Page 1 (faders 1-40)` or `Page 2 (faders 41-80)`, the page the fader selection wheel is on
@@ -596,7 +636,10 @@ moves a channel fader). Scroll over a strip: 5 % per notch.
 
 ## About (Tab 29)
 
-![About, tab 29](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab29.jpg)
+![About, tab 29](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab29.jpg)
+![About Channel with its sections](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-about-ch.jpg)
+![About Channel: Usage and Link](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-about-sections.jpg)
+![About a palette](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-about-target.jpg)
 
 Five lines: `StageDesk SD-1 lighting console`, `Channels: 512    Faders: 40 x 2 pages`,
 `Output: universe n on DMX network "name"`, `Cues: n    Groups: n`, `Grand Master: n%` (and `(Blackout)`).
@@ -604,14 +647,15 @@ Five lines: `StageDesk SD-1 lighting console`, `Channels: 512    Faders: 40 x 2 
 
 ## Command History (Tab 30)
 
-![Command History, tab 30](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab30.jpg)
+![Command History, tab 30](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab30.jpg)
+![Command History after Undo, with a Redo row](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-history-redo.jpg)
 
 **Columns:** `#`, `Command`; the last 40 executed lines, newest at the top, each marked `LIVE:` or `PATCH:`.
 **Tap:** a row shows that line in the message area (it does not run it again).
 
 ## Lamp Controls (Tab 31)
 
-![Lamp Controls, tab 31](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab31.jpg)
+![Lamp Controls, tab 31](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab31.jpg)
 
 **Title:** `Lamp Controls (selected fixtures)`. Four rows: `Home` (every parameter to home), `Center` (pan and
 tilt to 50), `Open White` (full white, open gobo), `Flip` (pan half a turn, tilt mirrored).
@@ -619,13 +663,13 @@ tilt to 50), `Open White` (full white, open gobo), `Flip` (pan half a turn, tilt
 
 ## Channels In Use (Tab 32)
 
-![Channels In Use, tab 32](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab32.jpg)
+![Channels In Use, tab 32](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab32.jpg)
 
 **Columns:** `Chan`, `Level`, `Type`; every channel whose output is above 0. **Tap:** a row selects that channel.
 
 ## Color Paths (Tab 33)
 
-![Color Paths, tab 33](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab33.jpg)
+![Color Paths, tab 33](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab33.jpg)
 
 **Title:** `Color Paths (tap to use: Cue n Path p)`. Two rows: `0  Linear (straight through RGB)` and
 `1  Hue (around the colour circle)`. **Tap:** adds `Path 0` or `Path 1` to the command line.
@@ -639,8 +683,8 @@ Row `2  User: via R G B` is an editable path: fades on it pass through the via c
 
 ## Fader List Display (Tab 35) and Fader Config (Tab 36)
 
-![Fader List Display, tab 35](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab35.jpg)
-![Fader Config, tab 36](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab36.jpg)
+![Fader List Display, tab 35](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab35.jpg)
+![Fader Config, tab 36](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab36.jpg)
 
 Both show the same table for the 80 submasters, with different titles (`Fader List`,
 `Fader Config (tap Mode to change)`). **Columns:** `Fader`, `Level`, `Mode (tap)` (Additive or Inhibitive),
@@ -656,7 +700,8 @@ Both show the same table for the 80 submasters, with different titles (`Fader Li
 
 ## Output Viewer (Tab 37)
 
-![Output Viewer, tab 37](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab37.jpg)
+![Output Viewer, tab 37](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab37.jpg)
+![sACN Output Viewer with its side panel](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-output-eos.jpg)
 
 **Title:** `Output Viewer: Universe n`. A grid of all 512 DMX slots, 32 per row. A slot above 0 is on a dark-blue
 cell and shows its value; a slot at 0 is a dot, except that every eighth slot in a row shows its address number instead.
@@ -664,7 +709,7 @@ Nothing to tap.
 
 ## 3D View (Tab 38)
 
-![3D View, tab 38](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab38.jpg)
+![3D View, tab 38](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab38.jpg)
 
 **Title:** `3D View (plan)`. A plan view of the fixtures on the desk's universe around the desk (drawn as a bar
 in the middle). Each is a small square lit with its output colour and labelled with its channel number
@@ -674,6 +719,9 @@ Players show as orange squares with their name, and Focus Points as green crossh
 
 
 ## Focus Points (Tab 43) and Trackables (Tab 44)
+
+![Focus Points](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab43.jpg)
+![Trackables](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab44.jpg)
 
 Moving lights can follow a player. Modelled on Eos Focus Points and tracker input (RTTrP, BlackTrax): here the trackers are the players.
 
@@ -699,25 +747,51 @@ Note: these zero points are a convention of the desk. This has been checked in t
 
 ## Custom Direct Selects (Tab 39)
 
-![Custom Direct Selects, tab 39](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab39.jpg)
+![Custom Direct Selects, tab 39](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab39.jpg)
 
 Channels as buttons, `Ch n`, ten across, so 12 rows of 10. A button is outlined yellow when selected and
 filled blue when the channel is lit. **Tap:** selects that channel.
 
 ## Encoder Maps (Tab 40)
 
-![Encoder Maps, tab 40](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab40.jpg)
+![Encoder Maps, tab 40](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab40.jpg)
 
 A reference table with `Page` and `Encoders`: Intensity: Intensity; Focus: Pan, Tilt; Color: Red,
 Green, Blue; Shutter: Strobe; Image: Gobo, Gobo Rot, Prism; Form: Zoom, Iris, Edge, Frost. It is the same map ML Controls uses. Nothing to tap.
 
 ## Browser (the CIA)
 
-![Browser, File](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab42.jpg)
+
 
 Like Eos, the Browser is not a numbered tab: it covers the Central Information Area on monitor 2. Open it with `Displays` > `Browser` (the `Browser` softkey) or the `Displays` key; `Displays` again, or any tab, closes it. A bar of four buttons across the top of the displays list is **Home** (Eos's Workspace Layout Menu): **Displays / Controls** (the list of displays), **Layout Options** (`Close All Tabs In This Workspace`, `Reset This Workspace`, `Reset ALL Monitors & Workspaces`, `Monitor Mapping` which swaps the two monitors), **Monitor Snapshots** (record the tabs of a monitor and put them back later) and **Workspaces** (four saved sets of tabs; a workspace never used starts as the start-up layout). **Record Target Lists** opens the Groups, Palettes, Presets, Subs, Macros, Snapshots, Effects, Curves and Magic Sheet lists (blue header). **File** is Eos's Browser > File. Shows live in the world's **Show File Archive**, so every desk in the world opens, merges and
 saves the same shows. Each save adds a version stamped with the date and time; a show with several versions is
 written **bold** (its newest version), and its arrow lists the older ones.
+
+### Home
+
+Home is the bar of four buttons above the displays list in the Browser (Eos's Workspace Layout Menu). Tap a button to change the part below it.
+
+| Button | Holds |
+| --- | --- |
+| **Display and Control Icons** | The list of displays and controls (the table above). |
+| **Layout Options** | `Close All Tabs In This Workspace`, `Reset This Workspace`, `Reset ALL Monitors & Workspaces` and `Monitor Mapping: Swap Monitors`. |
+| **Single Monitor Snapshots** | `Record Snapshot Of Monitor 1` and the snapshots you recorded: the tabs of a monitor, put back later. |
+| **Workspaces** | Four saved sets of tabs. A workspace never used starts as the start-up layout. |
+
+![Home: Layout Options](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-home-layout.jpg)
+![Home: Single Monitor Snapshots](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-home-snaps.jpg)
+![Home: Workspaces](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-home-workspaces.jpg)
+
+**How to save and open a show.**
+
+1. Press the `Displays` key or the `Browser` softkey: the Browser covers the CIA on monitor 2.
+2. Open `File`, then tap `Save` (or `Save As...`, type a name, `Enter`).
+3. To load one later, tap `Open` > `Show File Archive` > the show. Choose which parts to take on the next screen (tap a part to leave it out), then `OK`.
+
+![Browser > File > Open](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-file-browser.jpg)
+![Open: choose the parts of the show](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-file-parts.jpg)
+![Browser > Clear asks before it deletes](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-clear-confirm.jpg)
+![Browser > Setup](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-setup.jpg)
 
 - **Save** (`Save (Show File Archive\name)`): a new version of the open show. `Shift` + `Update` does the same from
   anywhere. A new show not saved yet asks for a name.
@@ -741,14 +815,14 @@ The top of each monitor shows the open show's name, with `*` while it has unsave
 
 ## Diagnostics (Tab 99)
 
-![Diagnostics, tab 99](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab99.jpg)
+![Diagnostics, tab 99](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab99.jpg)
 
 A two-column list: `DMX network`, `Universe`, `Fixtures on the universe`, `Channels patched` (`n of 512`),
 `Cue lists / cues`, `Effects running` and `Grand Master`. Nothing to tap.
 
 ## Manual (Tab 100)
 
-![Manual, tab 100](https://raw.githubusercontent.com/TonyD365/stage-desk/main/docs/images/wiki/doc-tab100.jpg)
+![Manual, tab 100](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-tab100.jpg)
 
 A scrolling cheat sheet with the columns `Command` and `Does`, about twenty lines such as
 `1 Thru 10 @ Full Enter`, `Record Cue 5 Time 3 / 5` and `Tab 27 Enter`. Nothing to tap. See
@@ -757,14 +831,42 @@ A scrolling cheat sheet with the columns `Command` and `Does`, about twenty line
 
 ## Partitions, Solo Mode and the Cue List Index
 
+![Cue List Index with partitions and properties](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-cue-partition.jpg)
+
 `Cue 2 / {Partition} 1 Enter` puts cue list 2 in partition 1; `Record Partition 1` with channels selected defines it and `Delete Partition 1` removes it. A list in a partition records and plays only the channels of the partition. `Cue 2 / {Solo Mode} Enter` toggles solo for the list; Go To Cue Out leaves a solo list playing. In the Cue List Index the top half lists the lists, the bottom half the cues of the chosen list; the move column shows L (live), D (dark) or + (both).
 
 ## Gel Picker
 
+![The Gel Picker](https://raw.githubusercontent.com/TonyD365/theatrical-stagedesk/main/docs/images/wiki/doc-gel-picker.jpg)
+
+**How to pick a gel.**
+
+1. Select colour channels, for example `Chan 101 Enter`.
+2. Open ML Controls (`Tab 5 Enter`), go to Color and tap `Gel`, or tap `Gels` in the Color Picker (`Tab 27 Enter`).
+3. Tap a library button (Roscolux, E-Colour+, Roscolene, Cinegel, Lee, GAM, Apollo), narrow it with `Find` (number or name), and tap a swatch. `Match` chooses Brightest, Spectral or Hybrid.
+
 ML Controls `Gel` (or `Gels` in the Color Picker) opens the Gel Picker window: Rosco (Roscolux, E-Colour+, Roscolene, Cinegel), Lee, GAM and Apollo. Find narrows by number or name, Match chooses Brightest, Spectral or Hybrid. Gel colours come from a public dataset (eosti/color-filter-sds); the catalogue is not complete and the swatches are display colours, not spectral data. A channel coloured from a gel shows `G` until its colour changes. `Tint` and `Spectrum` (Hold Color Point, four or more colour parameters) are in the Color Picker space buttons.
+
+## More behaviours, by topic
+
+Details that are easy to miss, grouped by what they touch. Page numbers (p.) are the Eos manual v3.3.10.
+
+### Displays and windows
+
+**Eos audit 2 additions (batch 5).** Command History lists only commands that changed something; `Undo` greys them and a `{Redo}` row brings them back. Tapping the Intensity header of the Live Summary collapses it to intensity only. The sACN Output Viewer has a side panel (universe arrows and box, Follow Command Line, About, address, source) and the Patch Output cell shows every address value. About Channel has sections (Current Value, Background, Moves, Usage, Patch, Fixture Notes, Lamp Controls), Link and size buttons; the encoders have Home / Min / Max / Mode buttons. ML Controls blocks fold and the wheel scrolls categories. The Color Picker has xy, u'v', HS, HSB, RGB and CMY views, gel match modes (Brightest, Spectral, Hybrid) and Sort No. Snapshots can record one monitor or both. Display Setup adds Preserve Blind, Blind Next/Last target, Pop-up Nav Lock and Pop-up Magic Sheet; Cue List Index adds Partition, List Solo, List Properties and List Edit.
+
+### Color Picker and tools
+
+**Eos checks (batch 6).** In the Color Picker a press just outside the chart clamps to its edge, and with a gamut triangle chosen a press outside it lands on the nearest edge point. `Effect n BPM x` works on step-based and absolute effects only; editing the cycle time removes the BPM. Holding the use or attack button on a pad, slider, encoder or fader on the monitors keeps sending, so the value follows the crosshair.
+
+### Palettes, subs, Setup and Offset
+
+**Eos checks (manual v3.3.10, round 3).** Palette and preset recall act only on the selected channels (manual p.563, p.574); `Recall From Palette n` with nothing selected takes the palette's own channels. A shielded (Exclusive) sub holds its channels against cues, other subs and manual control, only Park beats it (p.677); intensity of subs is HTP unless the sub is set to LTP. Setup > User > Manual Control now has **Highlight Preset** and **Lowlight Preset**: a preset whose intensities replace the Highlight level and the Lowlight level of the list (p.488, p.532); `{chans} Highlight Rem Dim [/] n Enter` sets a temporary rem dim for that Highlight (p.533). Query has `Can't Be` (p.545). Offset follows the manual: `Reorder` puts the channels back in numeric order, `Interleave` makes spread sets (`1 Thru 12 Chan Per Group 4 Interleave` = 1,4,7,10 / 2,5,8,11 / 3,6,9,12), `Jump n` skips n channels after each group (p.509-510). `Effect n Learn Time Enter` samples the BPM from your `Enter` taps (the average of the last three taps; `Learn` ends it), `Effect n Learn Time Time Enter` sets each step's step time from the gaps between taps (p.662). The Home headings use the manual's names: Display and Control Icons, Layout Options, Single Monitor Snapshots, Workspaces (p.323-326).
+
+### Subs, effects and Learn Time
 
 **Eos checks (manual v3.3.10, round 4).** Sub List has two more flag columns, `NoRec` (Exclude From Record: the sub's output is not recorded into cues) and `NoGM` (Exclude From Grandmaster: the Grandmaster cannot master it); tap a cell to switch it (p.679). A cue record now includes the output of the subs that are not excluded (p.610); the other sub parameters are not recorded. In the effect editor `Step n Thru m Offset Even` (or `Odd`, a number) edits several rows at once, and `Action` is the Absolute effect's name for `Step` (p.510). With an effect running and its editor closed, `Effect n BPM x` is a cue level override: only the speed changes, the step / action times stay; `{chans} Effect n BPM x` changes just those channels (a `+` in the Effect Status Rate column). Recording the cue keeps it, and Ext Links shows `En*` (p.663). Learn Time Discrete Steps: for an absolute effect each tap sets the action's fade plus dwell (the fade stays, the rest is dwell); `@` adds a new step at the end, and Enter then goes back to the first step (p.662-663). A Highlight or Lowlight Preset now also brings its non-intensity values; a channel the preset holds anything for keeps its other parameters as they are (p.532). Setup > User > Manual Control has Rem Dim Preset and Highlight Rem Dim Preset: channels in the preset dim to its intensity, the others are not affected (p.488, p.533).
 
 ---
 
-<sub>This page is copied from [`docs/guide`](https://github.com/TonyD365/stage-desk/tree/main/docs/guide) in the repository. To change it, edit the file there (a pull request is welcome); edits made only here would be overwritten by the next copy.</sub>
+<sub>This page is copied from [`docs/guide`](https://github.com/TonyD365/theatrical-stagedesk/tree/main/docs/guide) in the repository. To change it, edit the file there (a pull request is welcome); edits made only here would be overwritten by the next copy.</sub>
